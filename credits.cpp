@@ -2,16 +2,3 @@
 
 
 
-int main()
-{
-    LCD.SetBackgroundColor(BLACK);
-    LCD.Clear();
-
-    LCD.WriteLine("Credits");
-
-    while (1) {
-        LCD.Update();
-        // Never end
-    }
-    return 0;
-}
